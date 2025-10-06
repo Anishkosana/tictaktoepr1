@@ -101,14 +101,14 @@ def computer(board):
 # check for win or tie again
 
 
-
-while gameRunnning:
-    printBoard(board)
-    playerInput(board)
-    checkWin()
-    checkTie(board)
-    switchPlayer()
-    computer(board)
-    checkWin()
-    checkTie(board)
+if __name__=="__main__":
+    while gameRunnning:
+        printBoard(board)
+        playerInput(board)
+        checkWin()
+        checkTie(board)
+        switchPlayer()
+        computer(board)
+        checkWin()
+        checkTie(board)
     
